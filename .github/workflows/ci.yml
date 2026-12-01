@@ -242,7 +242,7 @@ jobs:
           fetch-depth: 0
       # Gratuito em repositório de conta pessoal. Se o repo for movido para uma
       # organização, é preciso definir o secret GITLEAKS_LICENSE.
-      - uses: gitleaks/gitleaks-action@v2
+      - uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
